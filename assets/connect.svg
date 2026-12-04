@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-label="Let's connect"><title>Let's connect</title><style>
+.h{font-family:Impact,'Arial Black','Segoe UI',sans-serif}
+.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes dash{to{stroke-dashoffset:-60}}
+.blink{animation:blink 1s step-end infinite}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
+.flow{animation:dash 3s linear infinite}
+</style><defs>
+<linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FB4FF"/><stop offset="1" stop-color="#1F4FE0"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2F6BFF"/><stop offset="1" stop-color="#FF2D3D"/></linearGradient>
+<radialGradient id="glow" cx="0.8" cy="0.4" r="0.7"><stop offset="0" stop-color="#2F6BFF" stop-opacity="0.45"/><stop offset="1" stop-color="#060B1A" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx="0.1" cy="0.9" r="0.6"><stop offset="0" stop-color="#FF2D3D" stop-opacity="0.18"/><stop offset="1" stop-color="#060B1A" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#2F6BFF" stroke-opacity="0.09"/></pattern>
+</defs><rect x="1" y="1" width="998" height="228" rx="18" fill="#060B1A" stroke="#1B3A7A" stroke-opacity="0.6"/><rect x="1" y="1" width="998" height="228" rx="18" fill="url(#grid)"/><rect x="1" y="1" width="998" height="228" rx="18" fill="url(#glow)"/><rect x="1" y="1" width="998" height="228" rx="18" fill="url(#glow2)"/><rect x="20" y="20" width="960" height="190" rx="12" fill="#0A1430" fill-opacity="0.6" stroke="#1B3A7A" stroke-width="1.5"/><text x="48" y="56" class="m" font-size="12" letter-spacing="2" fill="#7F90B8">03 / START A CONVERSATION</text><text x="46" y="124" class="h" font-size="68" textLength="170" lengthAdjust="spacingAndGlyphs" fill="#EAF0FF">LET'S</text><text x="46" y="188" class="h" font-size="68" textLength="310" lengthAdjust="spacingAndGlyphs" fill="url(#gb)">CONNECT.</text><text x="520" y="100" class="h" font-size="32" textLength="340" lengthAdjust="spacingAndGlyphs" fill="#EAF0FF">TEST SOMETHING GREAT.</text><polygon class="pulse" style="animation-delay:0.0s" points="890.0,93.8 897.2,93.8 902.6,74 895.4,74" fill="#FF2D3D"/><polygon class="pulse" style="animation-delay:0.25s" points="902.6,93.8 909.8000000000001,93.8 915.2,74 908.0,74" fill="#FF2D3D"/><polygon class="pulse" style="animation-delay:0.5s" points="915.2,93.8 922.4000000000001,93.8 927.8000000000001,74 920.6,74" fill="#FF2D3D"/><text x="520" y="132" class="m" font-size="14" fill="#7F90B8">Open to QA roles, collabs and testing talk.</text><text x="520" y="158" class="m" font-size="14" fill="#3DA5FF">Pick a link below<tspan class="blink"> _</tspan></text></svg>
